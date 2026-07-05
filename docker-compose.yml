@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  locally-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: locally_ecommerce_container
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - VITE_STATIC_MODE=false
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped

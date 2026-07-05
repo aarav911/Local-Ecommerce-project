@@ -1,0 +1,6 @@
+{
+  "name": "Local E-Commerce Platform",
+  "description": "A full-stack e-commerce platform prototype for local artisans and regional goods with layered filters, full-text search, and interactive seller dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
