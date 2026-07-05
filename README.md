@@ -141,4 +141,3 @@ If you are hosting Locally on cloud servers (e.g., Google Cloud Run, AWS EC2, or
    Launches the compiled server instantly on Port 3000.
 
 ---
-*Locally E-Commerce Prototype — Production Ready.*
